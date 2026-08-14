@@ -74,7 +74,7 @@ python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
-👤 Author
+## 👤 Author
 Mahmoud Abdelrahman - Data Science & ML Enthusiast
 
 Repository: SmartShield-AI
